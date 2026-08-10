@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1006977177649",
+    "project_id": "tabebby-72d9f",
+    "storage_bucket": "tabebby-72d9f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1006977177649:android:8613f79fc3d19a133c9d10",
+        "android_client_info": {
+          "package_name": "com.tabebby.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1XiBCyO_zhggyrgmqQ8058bD4mLDlnNw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
